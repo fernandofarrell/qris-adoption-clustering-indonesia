@@ -25,22 +25,22 @@ To maintain reproducibility, the raw data used to construct the dataset in this 
 1. **Information and Communication Technology Development Index (IP-TIK)**
    * **Source:** Statistics Indonesia (Badan Pusat Statistik / BPS)
    * **Publication:** Indeks Pembangunan Teknologi Informasi dan Komunikasi 2024
-   * [Access the official BPS report here](URL_BPS_IPTIK)
+   * [Access the official BPS report here](https://www.bps.go.id/id/publication/2025/09/30/12567c4a325929839ae63740/indeks-pembangunan-teknologi-informasi-dan-komunikasi-2024.html)
 
 2. **Regional Demographic Data (Total Population)**
    * **Source:** Statistics Indonesia (Badan Pusat Statistik / BPS)
    * **Publication:** Jumlah Penduduk Menurut Provinsi 2024
-   * [Access the official BPS data table here](URL_BPS_POPULASI)
+   * [Access the official BPS data table here](https://sulut.bps.go.id/id/statistics-table/2/OTU4IzI=/jumlah-penduduk-menurut-provinsi-di-indonesia.html)
 
-3. **Micro and Small Enterprises (MSEs / UMKM) Data**
+3. **Micro and Small Enterprises (MSEs / UMK) Data**
    * **Source:** Statistics Indonesia (Badan Pusat Statistik / BPS)
    * **Publication:** Jumlah Perusahaan Industri Skala Mikro dan Kecil Menurut Provinsi
-   * [Access the official BPS data table here](URL_BPS_UMKM)
+   * [Access the official BPS data table here](https://www.bps.go.id/id/statistics-table/2/NDQwIzI=/jumlah-perusahaan-industri-skala-mikro-dan-kecil-menurut-provinsi.html)
 
 4. **Integrated QRIS Merchants Data**
    * **Source:** Indonesian Payment System Association (Asosiasi Sistem Pembayaran Indonesia / ASPI)
    * **Publication:** Laporan Tahunan ASPI & Buletin Statistik ASPI Triwulan IV 2024
-   * [Access the ASPI Annual Report here](URL_ASPI_ANNUAL) | [Access the Q4 2024 Statistics here](URL_ASPI_Q4)
+   * [Access the ASPI Annual Report here](https://aspi-indonesia.or.id/berita-info/laporan-tahunan/) | [Access the Q4 2024 Statistics here](https://aspi-indonesia.or.id/buletin-statistik-aspi-triwulan-iv-2024/)
 
 5. **QRIS Users Data**
    * **Source:** Bank Indonesia (BI) Provincial Economic Reports, supplemented by manually aggregated data from official provincial government (Pemprov) publications and validated regional economic news.
