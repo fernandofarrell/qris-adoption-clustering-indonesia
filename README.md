@@ -16,6 +16,38 @@ An unsupervised machine learning study evaluating the efficiency of Quick Respon
 While digital payment adoption in Indonesia is expanding rapidly, QRIS usage among Micro and Small Enterprises (MSEs) remains uneven across provinces. Analyzing raw demographic and transaction figures often introduces size bias because major economic hubs skew the distribution. This study shifts the focus from raw transaction volume to **adoption efficiency**, examining the relationship between regional digital readiness (IP-TIK) and actual consumer and merchant penetration.
 
 ## Dataset and Feature Engineering
+
+<details>
+<summary><strong>Click to view detailed Raw Data Sources</strong></summary>
+
+To maintain reproducibility, the raw data used to construct the dataset in this repository was collected from the following official public reports:
+
+1. **Information and Communication Technology Development Index (IP-TIK)**
+   * **Source:** Statistics Indonesia (Badan Pusat Statistik / BPS)
+   * **Publication:** Indeks Pembangunan Teknologi Informasi dan Komunikasi 2024
+   * [Access the official BPS report here](URL_BPS_IPTIK)
+
+2. **Regional Demographic Data (Total Population)**
+   * **Source:** Statistics Indonesia (Badan Pusat Statistik / BPS)
+   * **Publication:** Jumlah Penduduk Menurut Provinsi 2024
+   * [Access the official BPS data table here](URL_BPS_POPULASI)
+
+3. **Micro and Small Enterprises (MSEs / UMKM) Data**
+   * **Source:** Statistics Indonesia (Badan Pusat Statistik / BPS)
+   * **Publication:** Jumlah Perusahaan Industri Skala Mikro dan Kecil Menurut Provinsi
+   * [Access the official BPS data table here](URL_BPS_UMKM)
+
+4. **Integrated QRIS Merchants Data**
+   * **Source:** Indonesian Payment System Association (Asosiasi Sistem Pembayaran Indonesia / ASPI)
+   * **Publication:** Laporan Tahunan ASPI & Buletin Statistik ASPI Triwulan IV 2024
+   * [Access the ASPI Annual Report here](URL_ASPI_ANNUAL) | [Access the Q4 2024 Statistics here](URL_ASPI_Q4)
+
+5. **QRIS Users Data**
+   * **Source:** Bank Indonesia (BI) Provincial Economic Reports, supplemented by manually aggregated data from official provincial government (Pemprov) publications and validated regional economic news.
+   * **Note on Data Collection:** Due to the absence of a single centralized public database for provincial-level QRIS consumer adoption, the data for registered QRIS users was compiled by cross-referencing regional Bank Indonesia press releases, local government open datasets, and verified economic news reports.
+
+</details>
+
 The dataset (`data/qris_regional_dataset_2024.csv`) combines official **Q3 2024** public records covering all **34 Indonesian provinces**:
 * **Statistics Indonesia (BPS):** ICT Development Index (IP-TIK) and provincial population.
 * **Bank Indonesia (BI):** Total Micro and Small Enterprises (MSEs), QRIS users, and active QRIS merchants.
